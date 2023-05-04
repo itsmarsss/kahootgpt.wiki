@@ -46,6 +46,6 @@ KahootGPT in-site menu allows users to play Kahoot without the need to keep the 
 
 ## Getting Help
 
-For more information on how to use KahootGPT, check out our [How to use Wiki](https://github.com/itsmarsss/KahootGPT/wiki) and [Contributing Guidelines](https://github.com/itsmarsss/KahootGPT/blob/main/CONTRIBUTING.md).
+For more information on how to use KahootGPT, check out our [Tutorial Wiki](https://github.com/itsmarsss/KahootGPT/wiki/Tutorial) and [Contributing Guidelines](https://github.com/itsmarsss/KahootGPT/blob/main/CONTRIBUTING.md).
 
 Have questions or feedback? Contact us at itsmarzzzzzz@protonmail.com.
