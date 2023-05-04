@@ -1,5 +1,8 @@
 ## Welcome to the KahootGPT wiki!
 # KahootGPT
+
+> Note: If you have any questions or feedback for this project, you can reach us through either our [Discord Server](https://discord.gg/K8hgFHWeJQ) or email itsmarzzzzzz@protonmail.com.
+
 KahootGPT is a Chrome Extension that allows users to enhance their Kahoot experience.
 
 KahootGPT makes playing Kahoot games easier by generating the best possible answers for each question or highlighting the most accurate choice according to OpenAI's language models. It can also import questions from any Kahoot game and auto-tap the correct answer for players who prefer a more passive role or need help keeping up.
