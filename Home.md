@@ -19,12 +19,6 @@ KahootGPT in-site menu allows users to play Kahoot without the need to keep the 
 
 ![KahootGPT insite](https://github.com/itsmarsss/KahootGPT/blob/main/assets/insite.png)
 
-## KahootGPT
-
-Here is an image of KahootGPT popup and in-site menu in action.
-
-![KahootGPT screen](https://github.com/itsmarsss/KahootGPT/blob/main/assets/fullscreen.png)
-
 ## Installation
 ### Chrome Web Store
 
