@@ -4,10 +4,11 @@
 
 * [Home](https://github.com/itsmarsss/KahootGPT/wiki)
 
-## Help
+## Help/Support
 
 * [Tutorial](https://github.com/itsmarsss/KahootGPT/wiki/Tutorial)
 * [Installation](https://github.com/itsmarsss/KahootGPT/wiki/Installation)
+* [OpenAI configuration](https://github.com/itsmarsss/KahootGPT/wiki/OpenAI)
 
 ## Creating Issues
 
