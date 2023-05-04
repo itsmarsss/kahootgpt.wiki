@@ -4,9 +4,10 @@
 
 * [Home](https://github.com/itsmarsss/KahootGPT/wiki)
 
-## How To Use
+## Help
 
 * [Tutorial](https://github.com/itsmarsss/KahootGPT/wiki/Tutorial)
+* [Installation](https://github.com/itsmarsss/KahootGPT/wiki/Installation)
 
 ## Creating Issues
 
