@@ -1,0 +1,1 @@
+Thank you for visiting the KahootGPT wiki! We hope you found the information helpful. If you have any questions or suggestions, please feel free to contact us.
