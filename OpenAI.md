@@ -1,4 +1,4 @@
-# Welcome to the KahootGPT OpenAI configuration wiki!
+## Welcome to the KahootGPT OpenAI configuration wiki!
 # Configuring your OpenAI key
 ## Creating an OpenAI account
 
