@@ -38,7 +38,7 @@
 ### Third-party
 
 * [ExtensionPay Github](https://github.com/Glench/ExtPay)
-* [Stripe Privacy Policy](https://stripe.com/en-ca/legal/privacy-center)
-* [Stripe Terms of Service](https://stripe.com/en-ca/legal/end-users)
+* [Stripe Privacy Policy](https://stripe.com/legal/privacy-center)
+* [Stripe Terms of Service](https://stripe.com/legal/end-users)
 
 
