@@ -29,3 +29,5 @@
 3. Click on "OpenAI" at the top.
 
 4. Paste the API key into the text field and press "Save Changes".
+
+![KahootGPT popup > settings > openai](https://github.com/itsmarsss/KahootGPT/blob/main/assets/openai.png)
