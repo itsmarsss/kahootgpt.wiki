@@ -4,7 +4,7 @@
 
 ## Step 1: Install KahootGPT
 
-### [Most Up-To-Date Instructions here](https://github.com/itsmarsss/KahootGPT/wiki/Installation)
+#### [Most Up-To-Date Instructions Here](https://github.com/itsmarsss/KahootGPT/wiki/Installation)
 ### Chrome Web Store
 
 1. Open Google Chrome and go to the [KahootGPT extension page](https://chrome.google.com/webstore/detail/kahootgpt-kahoot-%20-chatgp/mmnbfkefbancfkmcbfeepiiniggfaobm).
@@ -32,8 +32,8 @@
 
 ## Step 2: Configure OpenAI
 
-### [Most Up-To-Date Instructions here](https://github.com/itsmarsss/KahootGPT/wiki/OpenAI)
-## Creating an OpenAI account
+#### [Most Up-To-Date Instructions Here](https://github.com/itsmarsss/KahootGPT/wiki/OpenAI)
+### Creating an OpenAI account
 
 1. Go to the [OpenAI website](https://openai.com/) and click on the "Sign up" button in the top right corner of the page.
 
@@ -41,7 +41,7 @@
 
 3. You will receive an email to verify your account. Click on the verification link in the email.
 
-## Generating an API key
+### Generating an API key
 
 1. Once you verify your account, you head over to the [OpenAI dashboard](https://platform.openai.com/account/api-keys).
    
@@ -53,7 +53,7 @@
 
 5. Your API key will be displayed on the screen. Make sure to copy it and keep it in a safe place. (It will only be shown to you once)
 
-## Using your API key
+### Using your API key
 
 1. Make sure to copy the API key to your clipboard.
 
@@ -63,6 +63,7 @@
 
 4. Paste the API key into the text field and press "Save Changes".
 
+![KahootGPT popup > settings > openai](https://github.com/itsmarsss/KahootGPT/blob/main/assets/openai.png)
 
 ## Step 3: Use on [Kahoot](https://kahoot.it/)
 
@@ -76,6 +77,7 @@
 
 5. You are all set, just put in your pin and select a nickname.
 
-> ⚠️ Notice: Ask/convince the Kahoot host to turn on "Show questions & answers" in settings.
+![KahootGPT popup > attach](https://github.com/itsmarsss/KahootGPT/blob/main/assets/attach.png)
 
-> KahootGPT instructions to be completed
+> ⚠️ Notice: Ask/convince the Kahoot host to turn on "Show questions & answers" in settings.
+> ![Kahoot game > settings > showq&a](https://github.com/itsmarsss/KahootGPT/blob/main/assets/q&a.png)
