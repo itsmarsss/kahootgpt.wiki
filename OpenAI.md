@@ -26,4 +26,6 @@
 
 2. Open the [KahootGPT](https://chrome.google.com/webstore/detail/kahootgpt-kahoot-%20-chatgp/mmnbfkefbancfkmcbfeepiiniggfaobm) extension and click the top right gear icon.
 
-3. Paste the API key into the text field and press "Save Changes".
+3. Click on "OpenAI" at the top.
+
+4. Paste the API key into the text field and press "Save Changes".
