@@ -92,7 +92,7 @@
 
 #### [Most Up-To-Date Instructions Here](https://github.com/itsmarsss/KahootGPT/wiki/Features)
 
-### Auto-tap *paid*
+### Auto-tap *(paid)*
 > Auto-tap is the big power button on both the insite menu and popup. This feature will automatically tap the best answer according to OpenAI's language model. With this on, you do not need to worry about clicking anymore in your Kahoot game.
 
 ### Attach
