@@ -69,7 +69,7 @@
 
 1. Make sure you are on [kahoot.it](https://kahoot.it/).
 
-2. Click on "ATTACH" to attach script to Kahoot.
+2. Click on "ATTACH" to attach a script to Kahoot.
 
 3. Wait about 5 seconds; do not click away.
 
@@ -81,3 +81,33 @@
 
 > ⚠️ Notice: Ask/convince the Kahoot host to turn on "Show questions & answers" in settings.
 > ![Kahoot game > settings > showq&a](https://github.com/itsmarsss/KahootGPT/blob/main/assets/q&a.png)
+
+## Step 4: Check Out Features
+
+#### [Most Up-To-Date Instructions Here](https://github.com/itsmarsss/KahootGPT/wiki/Features)
+
+### Auto-tap *paid*
+Auto-tap is the big power button on both the insite menu and popup. This feature will automatically tap the best answer according to OpenAI's language model. With this on, you do not need to worry about clicking anymore in your Kahoot game.
+
+### Attach
+Attach the script to Kahoot.it, this will only work if you're on Kahoot.it. Attaching the script gives you the insite menu that then uses OpenAI language models to help you play.
+
+### Detach
+Detach the script from Kahoot.it, this will only work if you're on Kahoot.it. Detaching the script will remove the insite menu, it essentially reloads the page. *You may need to click confirm on a popup dialog to reload the page.*
+
+### Console/Logs
+This is used for giving you tips/debug/errors. You shouldn't need this unless you found a bug and you need to submit an [Issue](https://github.com/itsmarsss/KahootGPT/issues)
+
+### KahootGPT Settings
+#### Auto-Highlight Answer
+Auto-highlight answer will automatically highlight the best answer according to OpenAI's language model on the Kahoot screen. So even if you don't have Auto-tap, you can still perform significantly better.
+
+#### Auto-Import Question
+Auto-import question will automatically crawl the Kahoot screen looking for the question and answers. This will minimize time wasted and will allow KahootGPT to select the best answer according to OpenAI's language model as soon as possible.
+
+### OpenAI Settings
+#### Cache OpenAI Key
+If you don't trust KahootGPT, you can set it so that KahootGPT will not store your key. This means, if you close the popup or re-attach, you will need to set the key again.
+
+#### OpenAI Model
+The OpenAI Model drop-down will allow you to select which OpenAI language model KahootGPT should run on. Choose your model, sometimes one works better than another.
