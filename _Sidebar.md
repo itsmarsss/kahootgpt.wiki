@@ -9,6 +9,7 @@
 * [Tutorial](https://github.com/itsmarsss/KahootGPT/wiki/Tutorial)
 * [Installation](https://github.com/itsmarsss/KahootGPT/wiki/Installation)
 * [OpenAI configuration](https://github.com/itsmarsss/KahootGPT/wiki/OpenAI)
+* [Features](https://github.com/itsmarsss/KahootGPT/wiki/Features)
 
 ## Creating Issues
 
