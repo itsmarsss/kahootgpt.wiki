@@ -96,7 +96,7 @@ Attach the script to Kahoot.it, this will only work if you're on Kahoot.it. Atta
 Detach the script from Kahoot.it, this will only work if you're on Kahoot.it. Detaching the script will remove the insite menu, it essentially reloads the page. *You may need to click confirm on a popup dialog to reload the page.*
 
 ### Console/Logs
-This is used for giving you tips/debug/errors. You shouldn't need this unless you found a bug and you need to submit an [Issue](https://github.com/itsmarsss/KahootGPT/issues)
+This is used for giving you tips/debug/errors. You shouldn't need this unless you found a bug and you need to submit an [Issue](https://github.com/itsmarsss/KahootGPT/issues).
 
 ### KahootGPT Settings
 #### Auto-Highlight Answer
