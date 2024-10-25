@@ -20,6 +20,16 @@
 
 5. Your API key will be displayed on the screen. Make sure to copy it and keep it in a safe place. (It will only be shown to you once)
 
+## Then you need to fund your API key (OpenAI no longer offers $5 for new sign-ups)
+
+1. Navigate to the [Billing](https://platform.openai.com/settings/organization/billing/overview) section of your account's Default Project
+
+2. Click "Add to credit balance" below the balance amount
+
+3. A $5 credit balance is recommended as it can help you complete up to 50 Kahoots
+
+4. Follow through the dialogue to get the $5 funding
+
 ## Using your API key
 
 1. Make sure to copy the API key to your clipboard.
