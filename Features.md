@@ -1,8 +1,8 @@
 ## Welcome to the KahootGPT tutorial wiki!
 # Features
 
-### Auto-tap *(paid)*
-> Auto-tap is the big power button on both the insite menu and popup. This feature will automatically tap the best answer according to OpenAI's language model. With this on, you do not need to worry about clicking anymore in your Kahoot game.
+### Auto-hoist *(paid)*
+> Auto-hoist is the big power button on both the insite menu and popup. This feature will automatically bring the best answer according to OpenAI's language model to the top half of the screen. All you need to do is spam-click the top until you click the answer.
 
 ### Attach
 > Attach the script to Kahoot.it, this will only work if you're on Kahoot.it. Attaching the script gives you the insite menu that then uses OpenAI language models to help you play.
